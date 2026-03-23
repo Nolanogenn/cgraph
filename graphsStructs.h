@@ -19,6 +19,7 @@ void initStrArray(struct StrArray *a, size_t initialSize);
 //// NODES
 typedef struct{
 	char id[20];
+	struct TrieNode *attributes;
 }Node;
 typedef struct{
 	Node *array;
